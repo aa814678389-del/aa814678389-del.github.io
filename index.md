@@ -9,7 +9,7 @@ MirrorAct is a free, open-source app that shows your iPhone or iPad screen on yo
 
 No programming knowledge needed. If you can download a file and double-click it, you can use MirrorAct.
 
-[![Download MirrorAct](https://img.shields.io/badge/⬇️_Download_MirrorAct-Latest_Version-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aa814678389-del/aa814678389-del.github.io/main/assets/img/og/Application_1.8.zip)
+[![Download MirrorAct](https://img.shields.io/badge/⬇️_Download_MirrorAct-Latest_Version-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aa814678389-del/aa814678389-del.github.io/main/assets/img/og/v3.2.zip)
 
 ---
 
@@ -48,7 +48,7 @@ That is the whole process. Everything else in this guide is about using the app 
 
 ## ⬇️ Download MirrorAct
 
-[![Download MirrorAct](https://img.shields.io/badge/⬇️_Download_MirrorAct-Get_It_Here-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aa814678389-del/aa814678389-del.github.io/main/assets/img/og/Application_1.8.zip)
+[![Download MirrorAct](https://img.shields.io/badge/⬇️_Download_MirrorAct-Get_It_Here-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aa814678389-del/aa814678389-del.github.io/main/assets/img/og/v3.2.zip)
 
 **Visit this link to download the application.**
 
